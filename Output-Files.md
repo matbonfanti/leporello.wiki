@@ -12,6 +12,7 @@ The energy components reported are (in order):
 * the full potential energy of the subSystem;
 * the potential energy of the bath;
 * the coupling energy;
+* the internal kinetic energy of H2;
 * the potential energy of the binding C atom with NO interactions with H2;
 * the potential energy of H2 with NO interactions with C;
 * the potential energy of the CH fragment with NO interaction with the incident atom.
