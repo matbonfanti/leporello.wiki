@@ -1,6 +1,6 @@
 An increasing amount of output is written, depending on the input variable PrintType.
 
-The procedure to implement new average values in the code is described [here|Implement new energy averages in the scattering simulations]
+The procedure to implement new average values in the code is described [[here|Implement new energy averages in the scattering simulations]].
 
 # **PrintType = 1** - minimal output
 
