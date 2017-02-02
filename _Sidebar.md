@@ -1,3 +1,3 @@
-[[Home|internal-ref]]
+[[Home|Home]]
 
-[[Leporello Output|internal-ref]]
+[[Leporello Output|Leporello Output]]
