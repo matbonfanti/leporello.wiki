@@ -1,3 +1,3 @@
 [[Home|Home]]
 
-[[Output Files|Leporello Output]]
+[[Leporello Output|Output Files]]
