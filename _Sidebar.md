@@ -1,1 +1,1 @@
-[[my internal link|Output-Description]]
+[[Leporello Output|internal-ref]]
